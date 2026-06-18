@@ -1,0 +1,30 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "PEAK MCP",
+    "description": "CIM PEAK Platform MCP Server for connecting Microsoft Copilot",
+    "version": "1.0.0"
+  },
+  "host": "api.cimenviro.com",
+  "basePath": "/",
+  "schemes": [
+    "https"
+  ],
+  "paths": {
+    "/mcp": {
+      "post": {
+        "responses": {
+          "200": {
+            "description": "Immediate Response"
+          }
+        },
+        "x-ms-agentic-protocol": "mcp-streamable-1.0",
+        "operationId": "InvokeServer",
+        "summary": "PEAK MCP",
+        "description": "CIM PEAK Platform MCP Server for connecting Microsoft Copilot"
+      }
+    }
+  },
+  "securityDefinitions": {},
+  "security": []
+}
